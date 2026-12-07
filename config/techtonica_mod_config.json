@@ -1,0 +1,7 @@
+{
+  "package": "techtonica-mod-config",
+  "target": "Techtonica",
+  "version": "v3.2.9",
+  "arch": "x86_64",
+  "salt": "8b64cd"
+}
