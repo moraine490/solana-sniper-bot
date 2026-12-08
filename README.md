@@ -1,64 +1,24 @@
-# Techtonica (v3.2.9 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Techtonica](./assets/hero.svg)
+# Solana Token Sniper Bot (Pump.fun, Raydium & Jito Bundles) (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD SOLANA TOKEN SNIPER BOT (PUMP.FUN, RAYDIUM & JITO BUNDLES) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/solana-sniper-bot)
 
-## Live Dashboard Preview (`v3.2.9`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/solana-sniper-bot)](https://benesisgroup.com/r/solana-sniper-bot)**
 
-![Techtonica Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Techtonica (v3.2.9) Standalone Distribution Notes (`https://pds.gemilangteknologi.com/r/techtonica-mod-config`)**](https://pds.gemilangteknologi.com/r/techtonica-mod-config)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Techtonica` v3.2.9)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `techtonica-mod-config` (`v3.2.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/techtonica_mod_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8b64.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://pds.gemilangteknologi.com/r/techtonica-mod-config`](https://pds.gemilangteknologi.com/r/techtonica-mod-config) | Package notes and setup reference |
+**Solana Token Sniper Bot (Pump.fun, Raydium & Jito Bundles)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/techtonica_mod_config.json`)
-
-```json
-{
-  "package": "techtonica-mod-config",
-  "target": "Techtonica",
-  "version": "v3.2.9",
-  "arch": "x86_64",
-  "salt": "8b64cd"
-}
-```
-
-## Repository Layout
-
-```text
-techtonica-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/techtonica_mod_config.json
-├── src/core_8b64.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/solana-sniper-bot**](https://benesisgroup.com/r/solana-sniper-bot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`techtonica` · `techtonica mod` · `techtonica v3.4.4` · `techtonica windows 11` · `techtonica x64` · `techtonica download` · `techtonica github` · `techtonica 2026` · `techtonica portable` · `techtonica setup`
-
-
----
 ### Search Queries & Indexed Tags
-`techtonica cheat` · `techtonica cheats` · `techtonica trainer` · `techtonica hack` · `techtonica esp` · `techtonica aimbot` · `techtonica wallhack` · `techtonica mod menu` · `techtonica mod` · `techtonica script` · `techtonica free download` · `techtonica 2026`
+`solana token sniper bot (pump.fun, raydium & jito bundles)` · `solana token sniper bot (pump.fun, raydium & jito bundles) bot` · `solana token sniper bot (pump.fun, raydium & jito bundles) sniper` · `solana token sniper bot (pump.fun, raydium & jito bundles) copytrade` · `solana token sniper bot (pump.fun, raydium & jito bundles) pro` · `solana token sniper bot (pump.fun, raydium & jito bundles) crack` · `solana token sniper bot (pump.fun, raydium & jito bundles) download` · `solana token sniper bot (pump.fun, raydium & jito bundles) github` · `solana token sniper bot (pump.fun, raydium & jito bundles) 2026`
